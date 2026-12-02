@@ -1,0 +1,1 @@
+# hello fellow nyx fuckers, this is the repo of a port of nyx clients modules but added to solstice. all of the solstice modles are gone and the client will only contain the nyx client modules. only a few are added atm tho.
